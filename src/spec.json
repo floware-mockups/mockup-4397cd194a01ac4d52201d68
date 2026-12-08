@@ -1,0 +1,209 @@
+{
+  "title": "Registro presenze del laboratorio didattico",
+  "description": "Consultazione delle presenze, degli orari e delle attività svolte durante le sessioni del laboratorio.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "presenze-laboratorio",
+      "title": "Presenze",
+      "description": "Elenco delle sessioni con entrata, uscita e attività registrate.",
+      "metrics": [
+        {
+          "label": "Sessioni registrate",
+          "value": "8"
+        },
+        {
+          "label": "Presenze complete",
+          "value": "6"
+        },
+        {
+          "label": "Uscite da verificare",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Partecipante",
+        "Entrata",
+        "Uscita",
+        "Attività",
+        "Esito"
+      ],
+      "rows": [
+        [
+          "12/05/2025",
+          "Lumo",
+          "09:00",
+          "11:00",
+          "Colori naturali",
+          "Completa"
+        ],
+        [
+          "12/05/2025",
+          "Vela",
+          "09:05",
+          "11:00",
+          "Colori naturali",
+          "Completa"
+        ],
+        [
+          "13/05/2025",
+          "Nubi",
+          "14:00",
+          "16:00",
+          "Piccoli circuiti",
+          "Completa"
+        ],
+        [
+          "13/05/2025",
+          "Oria",
+          "14:10",
+          "—",
+          "Piccoli circuiti",
+          "Da verificare"
+        ],
+        [
+          "15/05/2025",
+          "Timo",
+          "10:00",
+          "12:00",
+          "Forme in argilla",
+          "Completa"
+        ],
+        [
+          "15/05/2025",
+          "Lira",
+          "10:03",
+          "12:00",
+          "Forme in argilla",
+          "Completa"
+        ],
+        [
+          "16/05/2025",
+          "Miro",
+          "15:00",
+          "—",
+          "Storie sonore",
+          "Da verificare"
+        ],
+        [
+          "16/05/2025",
+          "Seli",
+          "15:08",
+          "17:00",
+          "Storie sonore",
+          "Completa"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Partecipante",
+        "Entrata",
+        "Uscita",
+        "Attività",
+        "Esito"
+      ]
+    },
+    {
+      "id": "attivita-laboratorio",
+      "title": "Attività svolte",
+      "description": "Riepilogo delle attività proposte nelle sessioni e dei partecipanti registrati.",
+      "metrics": [
+        {
+          "label": "Attività svolte",
+          "value": "6"
+        },
+        {
+          "label": "Partecipanti registrati",
+          "value": "8"
+        },
+        {
+          "label": "Sessioni da completare",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Attività",
+        "Partecipante",
+        "Entrata",
+        "Uscita",
+        "Esito"
+      ],
+      "rows": [
+        [
+          "12/05/2025",
+          "Colori naturali",
+          "Lumo",
+          "09:00",
+          "11:00",
+          "Completata"
+        ],
+        [
+          "12/05/2025",
+          "Colori naturali",
+          "Vela",
+          "09:05",
+          "11:00",
+          "Completata"
+        ],
+        [
+          "13/05/2025",
+          "Piccoli circuiti",
+          "Nubi",
+          "14:00",
+          "16:00",
+          "Completata"
+        ],
+        [
+          "13/05/2025",
+          "Piccoli circuiti",
+          "Oria",
+          "14:10",
+          "—",
+          "Da verificare"
+        ],
+        [
+          "15/05/2025",
+          "Forme in argilla",
+          "Timo",
+          "10:00",
+          "12:00",
+          "Completata"
+        ],
+        [
+          "15/05/2025",
+          "Forme in argilla",
+          "Lira",
+          "10:03",
+          "12:00",
+          "Completata"
+        ],
+        [
+          "16/05/2025",
+          "Storie sonore",
+          "Miro",
+          "15:00",
+          "—",
+          "Da verificare"
+        ],
+        [
+          "16/05/2025",
+          "Storie sonore",
+          "Seli",
+          "15:08",
+          "17:00",
+          "Completata"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Attività",
+        "Partecipante",
+        "Entrata",
+        "Uscita",
+        "Esito"
+      ]
+    }
+  ]
+}
